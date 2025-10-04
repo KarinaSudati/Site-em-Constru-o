@@ -71,3 +71,87 @@ main {
   border-top: 1px dashed #e0e0e0;
   padding: 25px;
 }
+
+/* Estilo para a seção Busca */
+.busca {
+  background-color: #f8f8ff; /* lavanda pastel para  fundo */
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /*Sombra mais leve que o fundo */
+  text-align: center;
+  border: 1px solid #e9e9f9;
+}
+
+.busca h2 {
+  color: #a8a8ff; /* um tom lavanda, lilás p o fundo */
+  font-size: 1.6em;
+  margin-bottom: 25px;
+}
+
+/* Estilo para o Container do Input e botão (usando flexbord) */
+.busca-input-container {
+  display: flex; /* alinha o campo de busca e o display lado a lado */
+  gap: 10px; /* espaçamento */
+  max-width: 500px; /* limita a largura para ficar centralizado */
+  margin: 0 auto; /* centraliza o container */
+}
+
+/* Estilo para o campo de busca(Input) */
+#campoBusca {
+  flex-grow: 1; /* faz com que o campo de busca ocupe o máximo de espaço possível */
+  padding: 12px 18px;
+  font-size: 1em;
+  border: 2px solid #a8a8ff; /* borda c cor pasel*/
+  border-radius: 8px; /* borda arredondadas*/
+  outline: none; /* remove o contorno padrão ao focar */
+  transition: border-color 0.3s; /* adiciona uma transição suave */
+} 
+
+#campoBusca:focus {
+  border-color: #7d7de8; /* a borda fica um pouco mais escura quando o usuário clica */
+
+}
+ /* Estilo para o botão busca */
+ 
+ #botaoBusca {
+  padding: 12px 25px;
+  font-size: 1em;
+  font-weight: 600;
+  color: white; /* cor do texto do botão*/
+  background-color: #a8a8ff; 
+  border: none;
+  border-radius: 8px;
+  cursor: pointer; /* muda o cursor pra indicar que é clicavél */
+  transition: background-color 0.3s, transform 0.1s;
+ }
+
+ #botaoBusca:hover {
+  background-color: #9292e8;
+ }
+
+ #botaoBusca:active {
+  transform: scale(0.98); /* pequeno efeito de "apertar" ao clicar */
+
+ }
+  /* Estilo para resultados de busca(ainda vazios, mas pronto p JS) */
+  #resultadosBusca {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px dashed #e0e0e0;
+    text-align: left;
+    min-height: 50px;
+  }
+  /* Estilo pra o rodapé */
+  footer {
+    width: 100%;
+    padding: 20px 0;
+    margin-top: auto; /* garante que o footer fique no fim da tela */
+    background-color: #e0f7fa; /* azul pastel suave*/
+    color: #66b2b2; /*verde pastel*/
+    font-size: 0.9em; /* fonte um pouco menor*/
+    border-top: 1px solid #c8e6c9; /* linha sutil para separar o restante do conteúdo*/
+
+  }
+   foter p {
+    margin: 0; /* remove a margem padrõ do paragráfo*/
+   }
