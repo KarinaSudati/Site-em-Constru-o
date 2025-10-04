@@ -1,0 +1,73 @@
+/* Isso é um seletor universal, ele remove as margens e preenchimentos
+Padrão que os navegadores adicionam, dando um controle maior*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo para o corpo da página*/
+body {
+  background-color: #fcfcfc; /*um branco muito suave*/
+  font-family: "Poppins", sans-serif; /* uma fonte um pouco mais arredondada*/
+  color: #555; /* um conza mais suave para texto principal*/
+  line-height: 1.6; /* Epaçamento entre as linhas do texto*/
+  flex-direction: column; /* Coloca os itens em coluna*/
+  align-items: center; /* Centraliza horinzontalmente os itens filhos */
+  min-height: 100vh; /* Garante que o body ocupe toda a altura da viewport */
+}
+
+header {
+  width: 100%;
+  padding: 20px 0;
+  text-align: center;
+  background-color: #ffe0e6; /* Um rosa pastel bem clarinho*/
+  color: #d6496f; /* Um rosa mais vibrante para o texto*/
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra suave par dar profundidade*/
+  margin-top: 30px; /* Espaço abaixo do cabeçalho*/
+}
+
+header h1 {
+  font-size: 2.5rem; /* Tamanho do titulo */
+  margin: 0; /* remove margem padrão do h1 */
+  letter-spacing: 2px; /* Espaçamento entre as letras */
+}
+
+/* Estilo para conteúdo principal (Centraliza as Seções) */
+
+main {
+  width: 90%; /* Largura máxima do conteúdo principal */
+  max-width: 800 px; /* Garante que não fique muito largo em telas grandes*/
+  padding: 20px;
+}
+
+/* Estilo para p card da mensagem*/
+.mensagem-do-dia {
+  background-color: #ffffff; /* Fundo branco para o card*/
+  border-radius: 15px; /* Bordas arredondadas */
+  padding: 30px;
+  margin-bottom: 40px; /* Espaço entre o card e a área de busca*/
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* Sombra mais visível para o card */
+  border: 1px solid #eee; /* Borda sutil para definir o limite */
+}
+
+/* Estilo para o título da Seção */
+
+.mensagem-do-dia h2 {
+  color: #66b2b2; /* Azul verde pastel para o título */
+  font-size: 1.8em;
+  margin-bottom: 20px;
+}
+
+/* Estilopara p texto da Mensagem(que vai ser inserido pelo JS) */
+#mensagemDiaria {
+  font-size: 1.4em;
+  font-weight: 600; /* deixa o texto da mensagem um pouco mais forte*/
+  color: #444;
+  padding: 10px;
+  min-height: 50px; /* Ajuda a manter o layout se a mensagem for curta*/
+  border-top: 1px dashed #e0e0e0;
+  padding: 25px;
+}
